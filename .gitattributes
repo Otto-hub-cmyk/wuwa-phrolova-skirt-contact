@@ -1,5 +1,8 @@
 * text=auto eol=lf
 *.cmd text eol=crlf
+# Keep shader bytes identical to the tested Overtone registration.
+*.hlsl -text -eol
+*.hlsli -text -eol
 *.xz binary
 *.png binary
 *.webp binary
