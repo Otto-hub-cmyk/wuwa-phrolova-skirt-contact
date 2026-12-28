@@ -1,0 +1,224 @@
+format = 98
+name = "弗洛洛 · R16K 白裙 · 素弦 H7 · 全腿接触"
+object = "phrolova"
+author = "Sunday_810 · 素弦 / original white dress by 327532/bili素素labr"
+folders = ["", "mer", "per"]
+
+[color_space]
+"Textures/LegFabric-Recital-16C-sRGB.png" = "srgb"
+"Textures/Phrolova-Recital-16C-White-sRGB.png" = "srgb"
+
+[mesh.mer]
+folder = "mer"
+model  = "mer.glb"
+
+[mesh.per]
+folder = "per"
+model  = "per.glb"
+
+[part."mer 0"]
+mesh     = "mer"
+replaces = 0
+diffuse = "Textures/Components-0 t=584e289f.dds"
+lightmap = "Textures/Components-0 t=a7bc8074.dds"
+
+[part."mer 1"]
+mesh     = "mer"
+replaces = 1
+
+[part."mer 2"]
+mesh     = "mer"
+replaces = 2
+diffuse = "Textures/Components-2 t=183fe440.dds"
+lightmap = "Textures/Components-2 t=b55a11e4.dds"
+
+[part."mer 3"]
+mesh     = "mer"
+replaces = 3
+diffuse = "Textures/LegFabric-Recital-16C-sRGB.png"
+lightmap = "Textures/LegFabric-Linen-13-Light.dds"
+normalmap = "Textures/Components-3 t=e6819fc8.dds"
+
+[part."mer 4"]
+mesh     = "mer"
+replaces = 4
+diffuse = "Textures/Phrolova-Recital-16C-White-sRGB.png"
+lightmap = "Textures/Components-4 t=854d739c.dds"
+normalmap = "Textures/Phrolova-Recital-16C-Silk.dds"
+
+[part."mer 5"]
+mesh     = "mer"
+replaces = 5
+diffuse = "Textures/Components-0-1-2-3-4-5-6 t=cd8fe20c.dds"
+
+[part."mer 6"]
+mesh     = "mer"
+replaces = 6
+diffuse = "Textures/Components-6 t=c235c6a7.dds"
+
+[part."per 0"]
+mesh     = "per"
+replaces = 0
+diffuse = "Textures/Components-0 t=584e289f.dds"
+lightmap = "Textures/Components-0 t=a7bc8074.dds"
+
+[part."per 1"]
+mesh     = "per"
+replaces = 1
+diffuse = "Textures/Components-1 t=5ef9b4d3.dds"
+lightmap = "Textures/Components-0-1-2-3-4 t=eb978a29.dds"
+
+[part."per 2"]
+mesh     = "per"
+replaces = 2
+diffuse = "Textures/Components-2 t=183fe440.dds"
+lightmap = "Textures/Components-2 t=b55a11e4.dds"
+
+[part."per 3"]
+mesh     = "per"
+replaces = 3
+diffuse = "Textures/Components-2-3 t=d8121963.dds"
+lightmap = "Textures/Components-3 t=b7d01975.dds"
+normalmap = "Textures/Components-3 t=e6819fc8.dds"
+
+[part."per 4"]
+mesh     = "per"
+replaces = 4
+diffuse = "Textures/Components-4 t=dd620352.dds"
+lightmap = "Textures/Components-4 t=854d739c.dds"
+normalmap = "Textures/Components-4 t=d054db9b.dds"
+
+[part."per 5"]
+mesh     = "per"
+replaces = 5
+diffuse = "Textures/Components-0-1-2-3-4-5-6 t=cd8fe20c.dds"
+
+[part."per 6"]
+mesh     = "per"
+replaces = 6
+diffuse = "Textures/Components-6 t=c235c6a7.dds"
+
+[option.HairToggle]
+choices = [0, 1]
+key     = "0"
+0.show  = ["mer 1/单麻花"]
+0.wear."mer 1" = { diffuse = "Textures/Components-1 t=5ef9b4d3.dds", lightmap = "Textures/Components-0-1-2-3-4 t=eb978a29.dds" }
+1.show  = ["Part 1"]
+1.wear."mer 1" = { diffuse = "res/D1.dds", lightmap = "res/L1.dds" }
+
+[option.swapvar]
+choices = [0, 1, 2]
+default = 1
+kind    = "detected"
+1.show  = ["Part 1", "mer 0/Part 0", "mer 1/单麻花", "mer 2/Part 2", "mer 5/Part 5", "mer 6/Part 6", "内裤", "带子", "手套", "无手", "脚", "裙.001", "鞋子"]
+2.show  = ["Part 3.007", "Part 4.003", "per 0/Part 0", "per 1/单麻花", "per 2/Part 2", "per 5/Part 5", "per 6/Part 6"]
+
+
+[option.SilkStage]
+name = "素弦 · 裙面支撑"
+choices = [0, 8, 9]
+names = { 0 = "0 原生丝绸 · 对照", 8 = "8 双腿联动 H6", 9 = "9 全腿接触 H7" }
+default = 9
+wrap = false
+
+[option.SilkEase]
+name = "前裙余量 · 第九档"
+choices = [0, 1]
+names = { 0 = "不外扩", 1 = "柔和外扩 · 最多 2 mm" }
+default = 1
+wrap = false
+
+[material.Grid]
+over = "own"
+hlsl = { geometry = "Shaders/StrictGridGS.hlsl", pixel = "Shaders/AxisPS.hlsl", only = true }
+two_sided = true
+depth_write = false
+
+[piece.AxisBoneProbe]
+when = 'swapvar is 1 and SilkStage in [8,9]'
+material = "Grid"
+shadow = false
+outline = 0
+
+[render.SilkSignal]
+draws = ["AxisBoneProbe", "ShinGauge", "ThighGauge"]
+size = "game"
+clear = "transparent"
+
+[piece.ProbeMeter]
+when = 'never'
+[piece.ProbeMotion]
+when = 'never'
+[piece.CardStep]
+when = 'swapvar is 1 and SilkStage in [8,9] and ShinTest is 1'
+material = "Readout"
+shadow = false
+outline = 0
+[piece.CardLink]
+when = 'never'
+
+[piece."裙.003"]
+when = 'swapvar is 1 and SilkStage is 0'
+
+[piece.SkirtOther]
+when = 'swapvar is 1 and SilkStage is not 0'
+
+[piece.SkirtRelay]
+when = 'never'
+
+[option.ShinTest]
+name = "读数卡（8 / 9）"
+choices = [0, 1]
+names = { 0 = "关 · 隐藏读数", 1 = "开 · 显示读数" }
+default = 0
+wrap = false
+
+[material.ShinDots]
+over = "own"
+hlsl = { geometry = "Shaders/ShinGridGS.hlsl", pixel = "Shaders/AxisPS.hlsl", only = true }
+two_sided = true
+depth_write = false
+
+[piece.ShinGauge]
+when = 'swapvar is 1 and SilkStage in [8,9]'
+material = "ShinDots"
+shadow = false
+outline = 0
+
+[material.Readout]
+params = { x200 = "SilkStage" }
+over = "own"
+hlsl = { geometry = "Shaders/GaugeGS.hlsl", pixel = "Shaders/GaugePS.hlsl", only = true }
+inputs.gs-t118 = "SilkSignal"
+two_sided = true
+depth_write = false
+
+
+[material.SharedSilk]
+params = { x200 = "SilkStage", y200 = "SilkEase" }
+over = "own"
+hlsl = { geometry = "Shaders/SupportGS.hlsl" }
+inputs.gs-t118 = "SilkSignal"
+
+[piece."裙.002"]
+when = 'swapvar is 1 and SilkStage not in [8,9]'
+
+[piece.FrontSupport6]
+when = 'swapvar is 1 and SilkStage in [8,9]'
+material = "SharedSilk"
+
+[piece.FlounceSupport6]
+when = 'swapvar is 1 and SilkStage in [8,9]'
+material = "SharedSilk"
+
+[material.ThighDots]
+over = "own"
+hlsl = { geometry = "Shaders/ThighGridGS.hlsl", pixel = "Shaders/AxisPS.hlsl", only = true }
+two_sided = true
+depth_write = false
+
+[piece.ThighGauge]
+when = 'swapvar is 1 and SilkStage is 9'
+material = "ThighDots"
+shadow = false
+outline = 0

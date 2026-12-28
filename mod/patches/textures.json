@@ -1,0 +1,54 @@
+{
+  "stocking-light": {
+    "source": "Components-3 t=b7d01975.dds",
+    "output": "LegFabric-Linen-13-Light.dds",
+    "source_sha256": "f88c8a7dc63499e035abe4e146ebf05562eb9b4f629ca1dc9d471d9c8a75235f",
+    "mode": "bc7-dds",
+    "expected": "7a904c0fd6d55a2a9f5f48d2fea74f87113edfd112d0ad293df02aca9def97b7",
+    "decoded_bytes": 4194452,
+    "changed_bytes": 88911,
+    "patch_sha256": "f1207003499536a4231e1bdafd6146caa8391156c759507a40f1c759b4cee842",
+    "patch_bytes": 8372
+  },
+  "stocking-colour": {
+    "source": "Components-2-3 t=d8121963.dds",
+    "output": "LegFabric-Recital-16C-sRGB.png",
+    "source_sha256": "165bd9b9d04a7008da6b9f84e213c9feb8ab91489b3ef1b992e0b01790918ab5",
+    "mode": "rgba",
+    "size": [
+      4096,
+      4096
+    ],
+    "decoded_bytes": 67108864,
+    "expected": "d3dc73e1358698bf1641fda792410eeb5aff87d8ac75d4d327de6cde4d46894e",
+    "changed_texels": 1087120,
+    "patch_sha256": "e426270f41912e63d1fc7db09e010020221f4ded7dcdade135e11dc3c17cc1f0",
+    "patch_bytes": 464624
+  },
+  "satin-normal": {
+    "source": "Components-4 t=d054db9b.dds",
+    "output": "Phrolova-Recital-16C-Silk.dds",
+    "source_sha256": "bd08a963b690ffdf41aadbe6bd5bd98b3a2f32d8914d83d755e627418fb10af8",
+    "mode": "bc7-dds",
+    "expected": "a3e286dbfbbf59a0e4e168632cc2160b83cbeed9bdd8ecb6706c3fa09257b3e5",
+    "decoded_bytes": 67109012,
+    "changed_bytes": 13179658,
+    "patch_sha256": "1bc2f13e522f6738c3053f77f59b6a368d3d18d3509fd16ece7ada9feeaf1006",
+    "patch_bytes": 9324580
+  },
+  "satin-colour": {
+    "source": "Components-4 t=dd620352.dds",
+    "output": "Phrolova-Recital-16C-White-sRGB.png",
+    "source_sha256": "a9b69c43b3cacff554390deefc2ded222a0125f79f2171a31729057a268f8684",
+    "mode": "rgba",
+    "size": [
+      8192,
+      8192
+    ],
+    "decoded_bytes": 268435456,
+    "expected": "b454e8f078aecd836d44824222e0290007da30ee016123095010b29fbe294bbd",
+    "changed_texels": 13343540,
+    "patch_sha256": "eefeb3ecd9cd8d663422e28ce35dd80fd0842e1d3d9ef46d61b47d32529fab32",
+    "patch_bytes": 20524668
+  }
+}

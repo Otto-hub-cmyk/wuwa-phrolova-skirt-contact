@@ -1,0 +1,166 @@
+{
+ "source_sha256": "febf1a22f2323e9703434307f765497eb9a8dc0018901642bd7f3f488a9f08b7",
+ "expected": "df5a48590add3dd9cd8ceee9f1c90f7a24836e27004c3ab92da21828c9c3eec0",
+ "patch_sha256": "c70477f18db43ed3c85ecb3aaad2192ee739ca02a406ea8363c891183fffaff8",
+ "buffer_digests": {
+  "index": "7364548fa74a36fd47b89c027ebb153047c701bbaa36e549089bbde0ce244f7d",
+  "origin": "9323c197035c323e45c961fc0c2f5df23a070c28cf97b896a5e2f5fd355edf5b",
+  "position": "1879b80affb47301820a13936b6f552d8cf04ff21c084c8c28803b951f553acb",
+  "vector": "c2aa1ebfd337cf5bda8fed8e7e981d385ee3cdd78e04f00e67a7b739fd605365",
+  "texcoord": "a2ccca29ab179b09f0b928f6ba99cd555964cff11a30514a4dd68b3e65d5e67f",
+  "colour": "9e833e78cb14a991b2c5d76e2f09f7c2dce11e736be17bc2568d68604c6a215a",
+  "blend": "870b2bb99b8659806efb1168a397833aa19e4dc8806057552e90355ddd24cc2b",
+  "shapekey_starts": "3c0d5faee822af02d2238b9ade578e18ea5fe0eb12c4f2831e98861c7f7a1c0c",
+  "shapekey_vertex_offsets": "b83ff028087aec9570c1988167cba944cb66bc69fdedfdcae7ef831325b4826a",
+  "shapekey_vertex_ids": "0710bb6bd15597dc49db593e499872b1a2831fc1cdd0cdd6b4c91bf98c880b46"
+ },
+ "old": {
+  "Part 0": [
+   0,
+   17916
+  ],
+  "Part 1": [
+   17916,
+   39900
+  ],
+  "单麻花": [
+   57816,
+   16092
+  ],
+  "Part 2": [
+   73908,
+   11355
+  ],
+  "无手": [
+   85263,
+   99672
+  ],
+  "脚": [
+   184935,
+   3720
+  ],
+  "内裤": [
+   188655,
+   4800
+  ],
+  "带子": [
+   193455,
+   30888
+  ],
+  "手套": [
+   224343,
+   12144
+  ],
+  "裙.001": [
+   236487,
+   47736
+  ],
+  "裙.002": [
+   284223,
+   15600
+  ],
+  "裙.003": [
+   299823,
+   290577
+  ],
+  "鞋子": [
+   590400,
+   13635
+  ],
+  "Part 5": [
+   604035,
+   1797
+  ],
+  "Part 6": [
+   605832,
+   801
+  ]
+ },
+ "ops": [
+  [
+   0,
+   10
+  ],
+  "[option.SilkStage]\nvariable = 'SilkStage'\nvalues   = { \"0 原生丝绸 · 对照\" = 0, \"8 双腿联动 H6\" = 8, \"9 全腿接触 H7\" = 9 }\n\n[option.SilkEase]\nvariable = 'SilkEase'\nvalues   = { \"不外扩\" = 0, \"柔和外扩 · 最多 2 mm\" = 1 }\n\n[option.ShinTest]\nvariable = 'ShinTest'\nvalues   = { \"关 · 隐藏读数\" = 0, \"开 · 显示读数\" = 1 }\n\n[shader.\"Shaders/AxisPS.hlsl\"]\nps = \"b9488542c7fd934a31d54bce6b803c6e\"\n\n[shader.\"Shaders/GaugeGS.hlsl\"]\ngs = \"0231338b7c1cbf4b57f92ed0db2d2fd8\"\n\n[shader.\"Shaders/GaugePS.hlsl\"]\nps = \"61057951898d90ca4b082378476f79a7\"\n\n[shader.\"Shaders/ShinGridGS.hlsl\"]\ngs = \"8067ca0384426caafa4b1c6aaf318249\"\n\n[shader.\"Shaders/StrictGridGS.hlsl\"]\ngs = \"1c44a524b91af05107ff8a6463c9ac27\"\n\n[shader.\"Shaders/SupportGS.hlsl\"]\ngs = \"a3ffbbca6d72daf7b2d982cb783d7a3d\"\n\n[shader.\"Shaders/ThighGridGS.hlsl\"]\ngs = \"10d9dcc280076e69d277165cd27df1f5\"\n\n",
+  [
+   10,
+   11
+  ],
+  "model = \"mer.glb\"\nmodel_stamp = \"36406216:1798469657337684100\"\nmodel_derive = 11\nmodel_space = 1\nmodel_names = 2\nmodel_taken = { digest = \"6b489780404e44e4d4ecd349c8677fa1\", stamp = \"36406216:1798469657337684100\" }\nvertices      = 154050\nvertex_groups = 346\n",
+  [
+   13,
+   16
+  ],
+  "position    = { file = \".overtone/built/mer/36406216-1798469657337684100/position.buf\", format = \"DXGI_FORMAT_R32G32B32_FLOAT\", stride = 12 }\nvector      = { file = \".overtone/built/mer/36406216-1798469657337684100/vector.buf\", format = \"DXGI_FORMAT_R8G8B8A8_SNORM\", stride = 8 }\ntexcoord    = { file = \".overtone/built/mer/36406216-1798469657337684100/texcoord.buf\", format = \"DXGI_FORMAT_R16G16_FLOAT\", stride = 16 }\ncolour      = { file = \".overtone/built/mer/36406216-1798469657337684100/colour.buf\", format = \"DXGI_FORMAT_R8G8B8A8_UNORM\", stride = 4 }\nblend       = { file = \".overtone/built/mer/36406216-1798469657337684100/blend.buf\", format = \"DXGI_FORMAT_R8_UINT\", stride = 16 }\nindex       = { file = \".overtone/built/mer/36406216-1798469657337684100/index.buf\", format = \"DXGI_FORMAT_R32_UINT\", stride = 12 }\n",
+  [
+   22,
+   26
+  ],
+  "bones         = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\n",
+  [
+   26,
+   33
+  ],
+  "bones         = [3, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 29]\n",
+  [
+   33,
+   41
+  ],
+  "bones         = [3]\n",
+  [
+   41,
+   48
+  ],
+  "bones         = [3, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 52, 53, 54, 55, 62, 70, 85, 93, 94, 95, 98, 105, 109, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 133, 134, 135, 136, 137, 138, 139, 140, 141, 162, 163, 164, 193, 194, 195, 196, 197, 205, 206, 207, 208, 209, 210, 211, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224]\n",
+  [
+   48,
+   56
+  ],
+  "bones         = [31, 32, 33, 34, 35, 36, 37, 38, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 52, 53, 54, 55, 59, 60, 61, 62, 63, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 122, 123, 124, 125, 126, 127, 128, 129, 130, 133, 134, 135, 136, 138, 139, 142, 143, 144, 145, 146, 147, 148, 149, 150, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 193, 194, 195, 196, 197, 199, 200, 202, 203, 205, 206, 207, 208, 209, 210, 211, 213, 216, 217, 218, 220, 221, 222, 223, 224, 237, 238, 239, 240, 241, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 276, 277, 278, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345]\n",
+  [
+   56,
+   64
+  ],
+  "  { piece = \"AxisBoneProbe\", at = [604035, 18] },\n  { piece = \"CardLink\", at = [604053, 6] },\n  { piece = \"SkirtOther\", at = [604059, 177111] },\n  { piece = \"SkirtRelay\", at = [781170, 113466] },\n  { piece = \"CardStep\", at = [894636, 6] },\n  { piece = \"ShinGauge\", at = [894642, 6] },\n  { piece = \"FrontSupport6\", at = [781170, 113466] },\n  { piece = \"FlounceSupport6\", at = [284223, 15600] },\n  { piece = \"ThighGauge\", at = [894648, 6] },\n  { piece = \"ProbeMeter\", at = [894654, 6] },\n  { piece = \"ProbeMotion\", at = [894660, 6] },\n",
+  [
+   64,
+   69
+  ],
+  "bones         = [3]\n",
+  [
+   69,
+   70
+  ],
+  "  { piece = \"Part 5\", at = [894666, 1797] },\n",
+  [
+   71,
+   76
+  ],
+  "bones         = [31, 32, 34, 35, 37, 38, 39]\n",
+  [
+   76,
+   77
+  ],
+  "  { piece = \"Part 6\", at = [896463, 801] },\n]\n\n[mesh.mer.skeleton]\npanels = [\n  [{ first = [3, 22], from = [4.800002, -3.2200017, 102.67999], last = [3, 76], to = [18.66, -27.050001, 42.47], share = 0.18036306 }, { first = [3, 24], from = [-4.800002, -3.2200017, 102.67999], last = [3, 77], to = [-18.659998, -27.050001, 42.47], share = 0.18036306 }, { first = [3, 31], from = [-3.909999, 6.709999, 101.21], last = [4, 20], to = [-23.619999, 13.330001, 45.81], share = 0.15639141 }, { first = [3, 28], from = [3.9100034, 6.7100015, 101.21], last = [3, 59], to = [25.46, 22.02, 40.89], share = 0.15334462 }, { first = [3, 48], from = [7.1799994, 2.89, 102.5], last = [3, 55], to = [34.26, -3.7499998, 45.120003], share = 0.16740797 }, { first = [3, 37], from = [-6.0999975, 0.11999956, 102.22], last = [4, 18], to = [-29.979998, 5.4799995, 43.120003], share = 0.16212988 }],\n]\nlegs = { each = [\n  { bones = [[4, 66], [4, 43]], at = [[6.9999995, -0.8400003, 86.25], [8.000001, -4.6099997, 48.02], [8.98, -7.219998, 10.820001]], radii = [9.218929, 8.29682, 5.6623745, 4.9184146, 4.904126] },\n  { bones = [[4, 13], [4, 45]], at = [[-6.9999995, -0.84000045, 86.25], [-8, -4.6900015, 48.079994], [-8.9800005, -7.2200003, 10.820002]], radii = [9.3283615, 8.404636, 5.696914, 4.925324, 4.9094453] },\n], over = [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90] }\nbones = [\n  { name = \"borrowed skirt 21.1.L\", parent = [3, 23], at = [1.4676944, 6.9647074, 101.5], lean = 0, along = 0.15433188, cloth = { stiff = 0.49590746, damp = 0.9614407, cone = 7.4181404, ring = { id = 0 } } },\n  { name = \"borrowed skirt 21.2.L\", parent = 0, at = [2.0155253, 9.649616, 89.04], lean = 0, along = 0.46631825, cloth = { stiff = 0.5533873, damp = 0.86157674, cone = 7.4181404 } },\n  { name = \"borrowed skirt 21.3.L\", parent = 1, at = [3.1264489, 14.410292, 76.58], lean = 0, along = 0.78259397, cloth = { stiff = 0.6406999, damp = 0.7441637, cone = 7.4181404 } },\n  { name = \"borrowed skirt 21.4.L\", parent = 2, at = [4.5223656, 19.69193, 64.80601], lean = 0, along = 0.89842933, cloth = { stiff = 0.78952044, damp = 0.6038927, cone = 7.4181404 } },\n  { name = \"borrowed skirt 21.5.L\", parent = 3, at = [5.7356515, 23.620205, 53.06], lean = 0, along = 0.6185409, cloth = { stiff = 1.1296618, damp = 0.4220605, cone = 7.4181404 } },\n  { name = \"borrowed skirt 21.6.L\", parent = 4, at = [6.7179503, 28.093166, 40.137997], lean = 0, along = 0.5, cloth = { stiff = 2.6329112, damp = 0.18108685, cone = 7.4181404, tip = [6.706659, 27.896578, 35.593094] } },\n  { name = \"borrowed skirt 22.1.L\", parent = [3, 23], at = [4.393129, 6.1608934, 101.5], lean = 0, along = 0.15434448, cloth = { stiff = 0.50144273, damp = 0.9508276, cone = 7.524134, ring = { id = 0 } } },\n  { name = \"borrowed skirt 22.2.L\", parent = 6, at = [6.062439, 8.58997, 89.04], lean = 0, along = 0.46656916, cloth = { stiff = 0.56109613, damp = 0.84973955, cone = 7.524134 } },\n  { name = \"borrowed skirt 22.3.L\", parent = 7, at = [9.502147, 12.913536, 76.58], lean = 0, along = 0.7834407, cloth = { stiff = 0.6530044, damp = 0.7301415, cone = 7.524134 } },\n  { name = \"borrowed skirt 22.4.L\", parent = 8, at = [12.94074, 16.642155, 64.463005], lean = 0, along = 0.8973477, cloth = { stiff = 0.8136619, damp = 0.5859751, cone = 7.524134 } },\n  { name = \"borrowed skirt 22.5.L\", parent = 9, at = [16.62622, 20.31805, 52.360004], lean = 0, along = 0.6182789, cloth = { stiff = 1.2080002, damp = 0.39469, cone = 7.524134 } },\n  { name = \"borrowed skirt 22.6.L\", parent = 10, at = [18.414728, 22.314854, 39.669003], lean = 0, along = 0.5, cloth = { stiff = 4.835264, damp = 0.09860591, cone = 7.524134, tip = [18.88877, 22.91731, 36.191547] } },\n  { name = \"borrowed skirt 23.1.L\", parent = [3, 23], at = [7.0761847, 4.3142667, 101.5], lean = 0, along = 0.15436777, cloth = { stiff = 0.4671994, damp = 1, cone = 6.850692, ring = { id = 0 } } },\n  { name = \"borrowed skirt 23.2.L\", parent = 12, at = [10.088889, 6.258069, 89.04], lean = 0, along = 0.46703225, cloth = { stiff = 0.51379174, damp = 0.9279744, cone = 6.850692 } },\n  { name = \"borrowed skirt 23.3.L\", parent = 13, at = [14.984927, 8.70518, 76.58001], lean = 0, along = 0.7850028, cloth = { stiff = 0.5814546, damp = 0.81998765, cone = 6.850692 } },\n  { name = \"borrowed skirt 23.4.L\", parent = 14, at = [20.108133, 10.965596, 64.188614], lean = 0, along = 0.895391, cloth = { stiff = 0.68624896, damp = 0.69477063, cone = 6.850692 } },\n  { name = \"borrowed skirt 23.5.L\", parent = 15, at = [24.129961, 12.07828, 51.800026], lean = 0, along = 0.61780435, cloth = { stiff = 0.8782263, damp = 0.5428961, cone = 6.850692 } },\n  { name = \"borrowed skirt 23.6.L\", parent = 16, at = [28.199804, 13.946176, 39.29382], lean = 0, along = 0.5, cloth = { stiff = 1.2419995, damp = 0.3838855, cone = 6.850692, tip = [28.915049, 14.330328, 36.24662] } },\n  { name = \"borrowed skirt 24.1.L\", parent = [3, 23], at = [8.610208, 1.2987882, 101.5], lean = 0, along = 0.15439819, cloth = { stiff = 0.46575323, damp = 1, cone = 6.821373, ring = { id = 0 } } },\n  { name = \"borrowed skirt 24.2.L\", parent = 18, at = [13.793796, 2.260645, 89.03999], lean = 0, along = 0.4676364, cloth = { stiff = 0.51167583, damp = 0.9318118, cone = 6.821373 } },\n  { name = \"borrowed skirt 24.3.L\", parent = 19, at = [17.498007, 2.1731403, 76.57999], lean = 0, along = 0.7870388, cloth = { stiff = 0.57868505, damp = 0.8239121, cone = 6.821373 } },\n  { name = \"borrowed skirt 24.4.L\", parent = 20, at = [22.907307, 2.1500201, 64.119995], lean = 0, along = 0.8929131, cloth = { stiff = 0.6825037, damp = 0.6985831, cone = 6.821373 } },\n  { name = \"borrowed skirt 24.5.L\", parent = 21, at = [28.479187, 1.7500188, 51.659996], lean = 0, along = 0.6172022, cloth = { stiff = 0.87321717, damp = 0.5460103, cone = 6.821373 } },\n  { name = \"borrowed skirt 24.6.L\", parent = 22, at = [33.89713, 1.933327, 39.199993], lean = 0, along = 0.5, cloth = { stiff = 1.2349156, damp = 0.3860876, cone = 6.821373, tip = [35.281796, 2.1405501, 36.98335] } },\n  { name = \"borrowed skirt 25.1.L\", parent = [3, 23], at = [8.326875, -2.0702062, 101.5], lean = 0, along = 0.1544311, cloth = { stiff = 0.4642128, damp = 1, cone = 6.7900715, ring = { id = 0 } } },\n  { name = \"borrowed skirt 25.2.L\", parent = 24, at = [14.268808, -3.3213549, 89.04], lean = 0, along = 0.4682891, cloth = { stiff = 0.50943387, damp = 0.9359126, cone = 6.7900715 } },\n  { name = \"borrowed skirt 25.3.L\", parent = 25, at = [18.229963, -4.9335933, 76.58], lean = 0, along = 0.7892363, cloth = { stiff = 0.5757601, damp = 0.82809764, cone = 6.7900715 } },\n  { name = \"borrowed skirt 25.4.L\", parent = 26, at = [22.771276, -6.936015, 64.12], lean = 0, along = 0.89032626, cloth = { stiff = 0.67856246, damp = 0.70264065, cone = 6.7900715 } },\n  { name = \"borrowed skirt 25.5.L\", parent = 27, at = [27.506964, -9.38632, 51.660004], lean = 0, along = 0.61657214, cloth = { stiff = 0.8679526, damp = 0.5493222, cone = 6.7900715 } },\n  { name = \"borrowed skirt 25.6.L\", parent = 28, at = [33.144287, -11.402041, 39.2], lean = 0, along = 0.5, cloth = { stiff = 1.2274703, damp = 0.38842943, cone = 6.7900715, tip = [33.394978, -11.503439, 37.52515] } },\n  { name = \"borrowed skirt 26.1.L\", parent = [3, 23], at = [6.061024, -4.463737, 101.5], lean = 0, along = 0.15446152, cloth = { stiff = 0.46281204, damp = 1, cone = 6.7615438, ring = { id = 0 } } },\n  { name = \"borrowed skirt 26.2.L\", parent = 30, at = [11.983606, -8.490302, 89.03999], lean = 0, along = 0.46889108, cloth = { stiff = 0.5074055, damp = 0.93965393, cone = 6.7615438 } },\n  { name = \"borrowed skirt 26.3.L\", parent = 31, at = [14.914894, -11.273244, 76.579994], lean = 0, along = 0.79126084, cloth = { stiff = 0.5731223, damp = 0.83190894, cone = 6.7615438 } },\n  { name = \"borrowed skirt 26.4.L\", parent = 32, at = [18.575096, -14.818011, 64.119995], lean = 0, along = 0.88801944, cloth = { stiff = 0.6750202, damp = 0.70632786, cone = 6.7615438 } },\n  { name = \"borrowed skirt 26.5.L\", parent = 33, at = [23.581512, -19.671507, 51.659996], lean = 0, along = 0.61600894, cloth = { stiff = 0.8632266, damp = 0.5523296, cone = 6.7615438 } },\n  { name = \"borrowed skirt 26.6.L\", parent = 34, at = [27.297474, -23.048822, 39.19999], lean = 0, along = 0.5, cloth = { stiff = 1.2207868, damp = 0.390556, cone = 6.7615438, tip = [27.100628, -22.972548, 37.40418] } },\n  { name = \"borrowed skirt 27.1.L\", parent = [3, 23], at = [3.3648834, -5.4497952, 101.5], lean = 0, along = 0.15448478, cloth = { stiff = 0.46175405, damp = 1, cone = 6.739958, ring = { id = 0 } } },\n  { name = \"borrowed skirt 27.2.L\", parent = 36, at = [7.4888124, -11.690912, 89.04], lean = 0, along = 0.46935108, cloth = { stiff = 0.50588, damp = 0.94248754, cone = 6.739958 } },\n  { name = \"borrowed skirt 27.3.L\", parent = 37, at = [9.198214, -15.073524, 76.58], lean = 0, along = 0.7928067, cloth = { stiff = 0.5711437, damp = 0.834791, cone = 6.739958 } },\n  { name = \"borrowed skirt 27.4.L\", parent = 38, at = [11.521788, -19.650097, 64.119995], lean = 0, along = 0.88630515, cloth = { stiff = 0.6723705, damp = 0.7091114, cone = 6.739958 } },\n  { name = \"borrowed skirt 27.5.L\", parent = 39, at = [15.507698, -27.123756, 51.660004], lean = 0, along = 0.6155896, cloth = { stiff = 0.8596949, damp = 0.55459857, cone = 6.739958 } },\n  { name = \"borrowed skirt 27.6.L\", parent = 40, at = [16.478176, -29.470566, 39.200005], lean = 0, along = 0.5, cloth = { stiff = 1.2157922, damp = 0.39216042, cone = 6.739958, tip = [16.202345, -29.124498, 37.030785] } },\n  { name = \"borrowed skirt 28.1.L\", parent = [3, 23], at = [1.0748868, -5.8177094, 101.5], lean = 0, along = 0.15449737, cloth = { stiff = 0.4970848, damp = 0.9591635, cone = 7.440782, ring = { id = 0 } } },\n  { name = \"borrowed skirt 28.2.L\", parent = 42, at = [2.2877264, -11.98429, 89.04], lean = 0, along = 0.46959978, cloth = { stiff = 0.55403864, damp = 0.86056376, cone = 7.440782 } },\n  { name = \"borrowed skirt 28.3.L\", parent = 43, at = [2.9350927, -16.06314, 76.58], lean = 0, along = 0.7936419, cloth = { stiff = 0.6440988, damp = 0.74023676, cone = 7.440782 } },\n  { name = \"borrowed skirt 28.4.L\", parent = 44, at = [3.7606206, -21.312443, 64.12], lean = 0, along = 0.88539517, cloth = { stiff = 0.80311674, damp = 0.5936691, cone = 7.440782 } },\n  { name = \"borrowed skirt 28.5.L\", parent = 45, at = [4.9990215, -29.04662, 51.660004], lean = 0, along = 0.61536676, cloth = { stiff = 1.2091063, damp = 0.39432892, cone = 7.440782 } },\n  { name = \"borrowed skirt 28.6.L\", parent = 46, at = [5.4850082, -32.384224, 39.2], lean = 0, along = 0.5, cloth = { stiff = 14.855207, damp = 0.03209552, cone = 7.440782, tip = [5.380594, -31.948584, 36.298313] } },\n  { name = \"borrowed skirt 28.1.R\", parent = [3, 23], at = [-1.0748868, -5.817709, 101.5], lean = 0, along = 0.15449737, cloth = { stiff = 0.49524778, damp = 0.96272135, cone = 7.405431, ring = { id = 0 } } },\n  { name = \"borrowed skirt 28.2.R\", parent = 48, at = [-2.2877264, -11.984289, 89.04001], lean = 0, along = 0.46959978, cloth = { stiff = 0.55146515, damp = 0.8645798, cone = 7.405431 } },\n  { name = \"borrowed skirt 28.3.R\", parent = 49, at = [-2.935093, -16.063137, 76.58], lean = 0, along = 0.7936419, cloth = { stiff = 0.64003915, damp = 0.74493194, cone = 7.405431 } },\n  { name = \"borrowed skirt 28.4.R\", parent = 50, at = [-3.7606206, -21.31244, 64.12], lean = 0, along = 0.88539517, cloth = { stiff = 0.79522985, damp = 0.599557, cone = 7.405431 } },\n  { name = \"borrowed skirt 28.5.R\", parent = 51, at = [-4.9990225, -29.046623, 51.660004], lean = 0, along = 0.61536676, cloth = { stiff = 1.1824664, damp = 0.4032128, cone = 7.405431 } },\n  { name = \"borrowed skirt 28.6.R\", parent = 52, at = [-5.4850082, -32.384228, 39.2], lean = 0, along = 0.5, cloth = { stiff = 5.292597, damp = 0.09008538, cone = 7.405431, tip = [-5.380594, -31.948584, 36.298313] } },\n  { name = \"borrowed skirt 27.1.R\", parent = [3, 23], at = [-3.364882, -5.449791, 101.5], lean = 0, along = 0.15448478, cloth = { stiff = 0.49165794, damp = 0.96975064, cone = 7.335986, ring = { id = 0 } } },\n  { name = \"borrowed skirt 27.2.R\", parent = 54, at = [-7.488811, -11.690914, 89.04], lean = 0, along = 0.46935108, cloth = { stiff = 0.54652536, damp = 0.8723943, cone = 7.335986 } },\n  { name = \"borrowed skirt 27.3.R\", parent = 55, at = [-9.198212, -15.073529, 76.58], lean = 0, along = 0.7928067, cloth = { stiff = 0.63213015, damp = 0.75425225, cone = 7.335986 } },\n  { name = \"borrowed skirt 27.4.R\", parent = 56, at = [-11.521785, -19.650097, 64.12], lean = 0, along = 0.88630515, cloth = { stiff = 0.779602, damp = 0.61157566, cone = 7.335986 } },\n  { name = \"borrowed skirt 27.5.R\", parent = 57, at = [-15.507698, -27.123753, 51.660004], lean = 0, along = 0.6155896, cloth = { stiff = 1.1300392, damp = 0.42191952, cone = 7.335986 } },\n  { name = \"borrowed skirt 27.6.R\", parent = 58, at = [-16.478176, -29.470566, 39.2], lean = 0, along = 0.5, cloth = { stiff = 3.0632315, damp = 0.15564792, cone = 7.335986, tip = [-16.202345, -29.124498, 37.030785] } },\n  { name = \"borrowed skirt 26.1.R\", parent = [3, 23], at = [-6.061023, -4.463735, 101.5], lean = 0, along = 0.15446152, cloth = { stiff = 0.49042156, damp = 0.9721954, cone = 7.3119593, ring = { id = 0 } } },\n  { name = \"borrowed skirt 26.2.R\", parent = 60, at = [-11.983608, -8.490303, 89.04], lean = 0, along = 0.46889108, cloth = { stiff = 0.5449347, damp = 0.8749409, cone = 7.3119593 } },\n  { name = \"borrowed skirt 26.3.R\", parent = 61, at = [-14.914897, -11.273245, 76.579994], lean = 0, along = 0.79126084, cloth = { stiff = 0.6293421, damp = 0.7575937, cone = 7.3119593 } },\n  { name = \"borrowed skirt 26.4.R\", parent = 62, at = [-18.575096, -14.818008, 64.12], lean = 0, along = 0.88801944, cloth = { stiff = 0.77344596, damp = 0.61644334, cone = 7.3119593 } },\n  { name = \"borrowed skirt 26.5.R\", parent = 63, at = [-23.581512, -19.671507, 51.660004], lean = 0, along = 0.61600894, cloth = { stiff = 1.1071277, damp = 0.43065098, cone = 7.3119593 } },\n  { name = \"borrowed skirt 26.6.R\", parent = 64, at = [-27.297476, -23.04882, 39.2], lean = 0, along = 0.5, cloth = { stiff = 2.627555, damp = 0.181456, cone = 7.3119593, tip = [-27.100628, -22.972548, 37.40418] } },\n  { name = \"borrowed skirt 25.1.R\", parent = [3, 23], at = [-8.326878, -2.0702055, 101.5], lean = 0, along = 0.1544311, cloth = { stiff = 0.49033752, damp = 0.97236204, cone = 7.3103237, ring = { id = 0 } } },\n  { name = \"borrowed skirt 25.2.R\", parent = 66, at = [-14.2688055, -3.3213534, 89.04], lean = 0, along = 0.4682891, cloth = { stiff = 0.5449909, damp = 0.8748506, cone = 7.3103237 } },\n  { name = \"borrowed skirt 25.3.R\", parent = 67, at = [-18.22996, -4.9335938, 76.58], lean = 0, along = 0.7892363, cloth = { stiff = 0.62901974, damp = 0.75798196, cone = 7.3103237 } },\n  { name = \"borrowed skirt 25.4.R\", parent = 68, at = [-22.771278, -6.936017, 64.12], lean = 0, along = 0.89032626, cloth = { stiff = 0.7716624, damp = 0.6178681, cone = 7.3103237 } },\n  { name = \"borrowed skirt 25.5.R\", parent = 69, at = [-27.50696, -9.386317, 51.660004], lean = 0, along = 0.61657214, cloth = { stiff = 1.096399, damp = 0.43486506, cone = 7.3103237 } },\n  { name = \"borrowed skirt 25.6.R\", parent = 70, at = [-33.144287, -11.4020405, 39.199997], lean = 0, along = 0.5, cloth = { stiff = 2.438484, damp = 0.19552542, cone = 7.3103237, tip = [-33.394978, -11.503439, 37.52515] } },\n  { name = \"borrowed skirt 24.1.R\", parent = [3, 23], at = [-8.610206, 1.2987877, 101.5], lean = 0, along = 0.15439819, cloth = { stiff = 0.4887682, damp = 0.9754841, cone = 7.2797403, ring = { id = 0 } } },\n  { name = \"borrowed skirt 24.2.R\", parent = 72, at = [-13.793792, 2.2606447, 89.03999], lean = 0, along = 0.4676364, cloth = { stiff = 0.54301, damp = 0.8780421, cone = 7.2797403 } },\n  { name = \"borrowed skirt 24.3.R\", parent = 73, at = [-17.498007, 2.1731424, 76.579994], lean = 0, along = 0.7870388, cloth = { stiff = 0.62552786, damp = 0.76221323, cone = 7.2797403 } },\n  { name = \"borrowed skirt 24.4.R\", parent = 74, at = [-22.907303, 2.1500204, 64.119995], lean = 0, along = 0.8929131, cloth = { stiff = 0.7639505, damp = 0.62410533, cone = 7.2797403 } },\n  { name = \"borrowed skirt 24.5.R\", parent = 75, at = [-28.479181, 1.7500192, 51.659996], lean = 0, along = 0.6172022, cloth = { stiff = 1.068874, damp = 0.44606346, cone = 7.2797403 } },\n  { name = \"borrowed skirt 24.6.R\", parent = 76, at = [-33.897125, 1.9333273, 39.199993], lean = 0, along = 0.5, cloth = { stiff = 2.134194, damp = 0.22340314, cone = 7.2797403, tip = [-35.281796, 2.1405501, 36.98335] } },\n  { name = \"borrowed skirt 23.1.R\", parent = [3, 23], at = [-7.076184, 4.3142657, 101.5], lean = 0, along = 0.15436777, cloth = { stiff = 0.4900554, damp = 0.9729218, cone = 7.3048325, ring = { id = 0 } } },\n  { name = \"borrowed skirt 23.2.R\", parent = 78, at = [-10.088893, 6.2580705, 89.03999], lean = 0, along = 0.46703225, cloth = { stiff = 0.544985, damp = 0.87486005, cone = 7.3048325 } },\n  { name = \"borrowed skirt 23.3.R\", parent = 79, at = [-14.984927, 8.70518, 76.58002], lean = 0, along = 0.7850028, cloth = { stiff = 0.62816584, damp = 0.7590123, cone = 7.3048325 } },\n  { name = \"borrowed skirt 23.4.R\", parent = 80, at = [-20.108133, 10.9656, 64.188614], lean = 0, along = 0.895391, cloth = { stiff = 0.7676336, damp = 0.6211109, cone = 7.3048325 } },\n  { name = \"borrowed skirt 23.5.R\", parent = 81, at = [-24.12996, 12.07828, 51.800026], lean = 0, along = 0.61780435, cloth = { stiff = 1.0738447, damp = 0.44399866, cone = 7.3048325 } },\n  { name = \"borrowed skirt 23.6.R\", parent = 82, at = [-28.199802, 13.946176, 39.293823], lean = 0, along = 0.5, cloth = { stiff = 2.1372411, damp = 0.2230846, cone = 7.3048325, tip = [-28.915049, 14.330328, 36.24662] } },\n  { name = \"borrowed skirt 22.1.R\", parent = [3, 23], at = [-4.3931293, 6.160893, 101.5], lean = 0, along = 0.15434448, cloth = { stiff = 0.49207324, damp = 0.9689322, cone = 7.3440447, ring = { id = 0 } } },\n  { name = \"borrowed skirt 22.2.R\", parent = 84, at = [-6.0624404, 8.589972, 89.04], lean = 0, along = 0.46656916, cloth = { stiff = 0.5479434, damp = 0.87013656, cone = 7.3440447 } },\n  { name = \"borrowed skirt 22.3.R\", parent = 85, at = [-9.502145, 12.913534, 76.579994], lean = 0, along = 0.7834407, cloth = { stiff = 0.63241917, damp = 0.7539076, cone = 7.3440447 } },\n  { name = \"borrowed skirt 22.4.R\", parent = 86, at = [-12.940737, 16.642153, 64.463], lean = 0, along = 0.8973477, cloth = { stiff = 0.77456796, damp = 0.6155504, cone = 7.3440447 } },\n  { name = \"borrowed skirt 22.5.R\", parent = 87, at = [-16.626223, 20.318047, 52.359993], lean = 0, along = 0.6182789, cloth = { stiff = 1.0890119, damp = 0.43781486, cone = 7.3440447 } },\n  { name = \"borrowed skirt 22.6.R\", parent = 88, at = [-18.414724, 22.314852, 39.66899], lean = 0, along = 0.5, cloth = { stiff = 2.2321465, damp = 0.21359959, cone = 7.3440447, tip = [-18.88877, 22.91731, 36.191547] } },\n  { name = \"borrowed skirt 21.1.R\", parent = [3, 23], at = [-1.4676944, 6.9647074, 101.5], lean = 0, along = 0.15433188, cloth = { stiff = 0.4922087, damp = 0.96866554, cone = 7.3466716, ring = { id = 0 } } },\n  { name = \"borrowed skirt 21.2.R\", parent = 90, at = [-2.0155241, 9.649614, 89.04001], lean = 0, along = 0.46631825, cloth = { stiff = 0.54821664, damp = 0.86970294, cone = 7.3466716 } },\n  { name = \"borrowed skirt 21.3.R\", parent = 91, at = [-3.1264503, 14.410292, 76.58], lean = 0, along = 0.78259397, cloth = { stiff = 0.63267154, damp = 0.75360686, cone = 7.3466716 } },\n  { name = \"borrowed skirt 21.4.R\", parent = 92, at = [-4.522366, 19.691935, 64.806], lean = 0, along = 0.89842933, cloth = { stiff = 0.77453405, damp = 0.61557734, cone = 7.3466716 } },\n  { name = \"borrowed skirt 21.5.R\", parent = 93, at = [-5.735649, 23.620203, 53.06], lean = 0, along = 0.6185409, cloth = { stiff = 1.0866262, damp = 0.43877614, cone = 7.3466716 } },\n  { name = \"borrowed skirt 21.6.R\", parent = 94, at = [-6.717949, 28.093157, 40.137997], lean = 0, along = 0.5, cloth = { stiff = 2.195005, damp = 0.2172139, cone = 7.3466716, tip = [-6.706659, 27.896578, 35.593094] } },\n",
+  [
+   78,
+   83
+  ],
+  "starts = \".overtone/built/mer/36406216-1798469657337684100/shapekey_starts.buf\"\nids = \".overtone/built/mer/36406216-1798469657337684100/shapekey_vertex_ids.buf\"\ndeltas = \".overtone/built/mer/36406216-1798469657337684100/shapekey_vertex_offsets.buf\"\nmoves = [[73908, 11355], [85263, 99672], [894666, 1797]]\n",
+  [
+   87,
+   89
+  ],
+  "model = \"per.glb\"\nmodel_stamp = \"22206600:1798362797746996800\"\nmodel_derive = 11\nmodel_space = 1\nmodel_names = 2\nmodel_taken = { digest = \"35f35560590d25f27d0badda52796b24\", stamp = \"22206600:1798362797746996800\" }\n",
+  [
+   89,
+   93
+  ],
+  "position    = { file = \".overtone/original/per/position.buf\", format = \"DXGI_FORMAT_R32G32B32_FLOAT\", stride = 12 }\nvector      = { file = \".overtone/original/per/vector.buf\", format = \"DXGI_FORMAT_R8G8B8A8_SNORM\", stride = 8 }\ntexcoord    = { file = \".overtone/original/per/texcoord.buf\", format = \"DXGI_FORMAT_R16G16_FLOAT\", stride = 16 }\ncolour      = { file = \".overtone/original/per/colour.buf\", format = \"DXGI_FORMAT_R8G8B8A8_UNORM\", stride = 4 }\nblend       = { file = \".overtone/original/per/blend.buf\", format = \"DXGI_FORMAT_R8_UINT\", stride = 16 }\nindex       = { file = \".overtone/original/per/index.buf\", format = \"DXGI_FORMAT_R32_UINT\", stride = 12 }\n",
+  [
+   99,
+   152
+  ],
+  "starts = \".overtone/original/per/shapekey_starts.buf\"\nids = \".overtone/original/per/shapekey_vertex_ids.buf\"\ndeltas = \".overtone/original/per/shapekey_vertex_offsets.buf\"\nmoves = [[34008, 11355], [45363, 415413], [460776, 71517], [532293, 1797]]\n"
+ ]
+}
