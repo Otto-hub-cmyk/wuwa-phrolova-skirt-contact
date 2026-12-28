@@ -18,9 +18,13 @@
 
 H7 读取当帧双腿位置，给前裙一段平滑、有限的位移。下一步要让算法记得上一帧布在哪里、速度多快，检查腿和布在两帧之间扫过的路径。碰上时让周围的布点一起让开，再用拉伸、弯曲和接缝约束保持裙型。这样才有机会处理临时踩石头、陡坡急停等未预先采集的动作。
 
-完整求解只在独立试验中跑过。WWMI 有 GPU 骨骼合并和顶点写回的公开先例，能否保持每个角色的跨帧状态仍待验证。[两条接入路线、失败试验和通过条件](docs/NEXT.md)
+完整求解只在独立试验中跑过。WWMI 有 GPU 骨骼合并和顶点写回的公开先例，能否在鸣潮里为每个角色保持跨帧布料状态仍待验证。我们已经向 Overtone 提交了[按角色接入计算通道的建议](https://github.com/tonewright/overtone-releases/issues/673)。
+
+[六种接入方案与独立 WWMI DX12 分支](docs/WWMI-DX12.md)　·　[完整物理方向、失败试验和通过条件](docs/NEXT.md)
 
 ## 我想穿这件衣服
+
+**请在 DX12 下关闭光线追踪，再比较裙面支撑。** [Overtone 说明](https://tonewright.dev/shaders.html#what-you-cant-do-yet)指出，光追开启时会略过几何着色器层。H7 依赖这一层推布，看到同色丝袜并不能确认支撑已生效。
 
 1. 准备 327532 / bili素素labr 的[弗洛洛-白裙 v2 原作](https://www.caimogu.cc/post/2139256.html)。先用 [Timbre](https://tonewright.dev/) 导入，保留一份没有编辑过的目录。
 2. 解压本项目的 [Release](https://github.com/Otto-hub-cmyk/wuwa-phrolova-skirt-contact/releases/latest)，在 Windows 上运行 `Install.cmd`。需要 64 位 Python，验证环境用 3.13。先选原版导入目录，再选存放新副本的上级目录。脚本保留原件，不更改人物体型或游戏文件。

@@ -32,9 +32,11 @@
 测量片绘制 → 每模型一次的计算 → 可见布片读取结果
 ```
 
-第一步只需要把同帧的测量图交给计算阶段，提供明确的就绪标记。第二步需要按模型实例隔离的双缓冲、时间步长、重载和消失时的重置语义。此前做过独立宿主、简单布片和软件渲染验证。独立程序能算出的结果，仍需通过运行时提供的接口，才能在本帧被正确绘制。
+第一步只需要把同帧的测量图交给计算阶段，提供明确的就绪标记。第二步需要按模型实例隔离的双缓冲、时间步长、重载和消失时的重置语义。此前做过独立宿主、简单布片和软件渲染验证。独立程序能算出的结果，仍需通过运行时提供的接口，才能在本帧被正确绘制。我们已将需求与最小用例提交给 [Overtone 维护者 · #673](https://github.com/tonewright/overtone-releases/issues/673)。
 
 ## WWMI 值不值得另做一个实验
+
+主线与独立移植要分开看。我们优先考虑 myparsleycat 的 DX12 分支。它的文档已展示按对象保留历史、用帧号排除重复绘制的办法。将这几项组合到《鸣潮》实际的裙布上还需要试验。见[六方案核对与一手出处](WWMI-DX12.md)。
 
 **值得做最小验证。** [WWMI-Tools](https://github.com/SpectrumQT/WWMI-Tools) 提供建模导出能力。运行时方面，[骨骼合并着色器](https://github.com/SpectrumQT/WWMI-Package/blob/8425abaaae0493c4cfa752a80e878bb5c1a000ec/WWMI/Core/WWMI/Shaders/SkeletonMerger.hlsl) 已把骨骼数据写到 GPU 缓冲。[形态键处理](https://github.com/SpectrumQT/WWMI-Package/blob/8425abaaae0493c4cfa752a80e878bb5c1a000ec/WWMI/Core/WWMI/Shaders/ShapeKeyApplier.hlsl) 会按顶点写回位置。[调度文件](https://github.com/SpectrumQT/WWMI-Package/blob/8425abaaae0493c4cfa752a80e878bb5c1a000ec/WWMI/Core/WWMI/ShapeKeys.ini) 也能看到计算阶段的调用。
 

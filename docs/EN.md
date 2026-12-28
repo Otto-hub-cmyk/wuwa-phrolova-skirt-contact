@@ -6,6 +6,8 @@
 
 ## Build a local copy
 
+Use DX12 with ray tracing off for the contact test. The [Overtone guide](https://tonewright.dev/shaders.html#what-you-cant-do-yet) says the geometry-shader layer is skipped with ray tracing on. Visible fabric alone cannot confirm that the corrective displacement ran.
+
 Obtain [the original white dress v2 by 327532 / bili素素labr](https://www.caimogu.cc/post/2139256.html) separately. Import it into [Timbre](https://tonewright.dev/) and open its model. Keep the untouched import including `mer.glb`, `per.glb`, textures, `.overtone/base` and `.overtone/original`. The source archive by itself is insufficient.
 
 On Windows with 64-bit Python 3.13, unzip the kit outside your wardrobe. `Install.cmd` creates a private virtual environment and installs NumPy and Pillow. Select the unedited import and a separate output parent. The CLI equivalent after installing `requirements.txt` is below.
@@ -29,5 +31,7 @@ In two 60 Hz reconstructions, moving from stage 8 to the earlier stage 9 reduced
 For unusual poses we would test a persistent cloth proxy, continuous swept contacts, seams, bend and stretch constraints, and consistent position and normal transfer. The independent NeDO experiment did not reach a real-time budget here. A promising next step for Overtone would be an instance-local dependency from a picture of pieces to a once-per-model compute pass, then a geometry stage. WWMI has GPU skeleton merging and position writes on its DX11 path. Cross-frame state and ordering still need validation. Neither a full physics solver nor a WWMI port is included.
 
 ## Asset-free examples
+
+For further work see the [DX12 port comparison](WWMI-DX12.md) and [Overtone feature request](https://github.com/tonewright/overtone-releases/issues/673). There are independent WWMI DX12 ports. We have not run this dress on them.
 
 Run `python examples/stride.py` and `python -m unittest discover -s tests -v` from the project root. For the constrained fitting example and the analytic capsule check, add SciPy and run `python examples/fit.py` and `python examples/validate_intervals.py`. The synthetic examples teach the method. They do not recreate private captures.

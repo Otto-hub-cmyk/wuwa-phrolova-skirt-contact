@@ -47,6 +47,8 @@ $python = '.\.venv\Scripts\python.exe'
 
 ## 穿戴与回退
 
+**DX12 可以保留，比较支撑时请关光追。** 根据 [Overtone 的限制说明](https://tonewright.dev/shaders.html#what-you-cant-do-yet)，光追开启时会略过几何着色器层。此时即使看到服装和丝袜，也不能据此判断附加位移已经生效。这个限制无法解释所有间歇性穿模。
+
 | 选项 | 用途 |
 | --- | --- |
 | 0 原生丝绸 | 关闭附加支撑，仍采用素弦的裙骨、丝绸和丝袜 |
